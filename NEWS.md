@@ -1,6 +1,15 @@
 This file summarizes the major and interesting changes for each release. For a
 detailed list of changes, please see the git history.
 
+0.14.1 (2026-11-28)
+-------------------
+
+### Fixed
+
+* Fix infinite loop in `ChildStdout::seek_forward` on premature EOF
+* fix: report a failing compressor also when writing to it fails
+  ([LP: #2157789](https://launchpad.net/bugs/2157789))
+
 0.14.0 (2026-02-04)
 -------------------
 
